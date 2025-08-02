@@ -1,0 +1,9 @@
+work progress
+
+  society maintainance managment system
+
+  1. owner login and registration done
+  2. admin login/registration done (only two)
+  3. admin add flat done
+  4. admin add maintainance to perticular flat done
+  5. admin get all maintainance list done
